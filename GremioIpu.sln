@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GremioDeIpu.Domain", "GremioDeIpu.Domain\GremioDeIpu.Domain.csproj", "{74C71B71-6E73-4CBC-9372-E570427798FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GremioDeIpu.Application", "GremioDeIpu.Application\GremioDeIpu.Application.csproj", "{1793FFF3-3EEE-4715-B0FB-235CD937F58C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GremioDeIpu.Infrastructure", "GremioDeIpu.Infrastructure\GremioDeIpu.Infrastructure.csproj", "{0110A2FF-4B65-4DC1-B541-55E747825B80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GremioDeIpu.Api", "GremioDeIpu.Api\GremioDeIpu.Api.csproj", "{D66D2D48-7040-4E10-AF91-DDD817B59FD0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74C71B71-6E73-4CBC-9372-E570427798FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74C71B71-6E73-4CBC-9372-E570427798FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74C71B71-6E73-4CBC-9372-E570427798FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74C71B71-6E73-4CBC-9372-E570427798FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1793FFF3-3EEE-4715-B0FB-235CD937F58C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1793FFF3-3EEE-4715-B0FB-235CD937F58C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1793FFF3-3EEE-4715-B0FB-235CD937F58C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1793FFF3-3EEE-4715-B0FB-235CD937F58C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0110A2FF-4B65-4DC1-B541-55E747825B80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0110A2FF-4B65-4DC1-B541-55E747825B80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0110A2FF-4B65-4DC1-B541-55E747825B80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0110A2FF-4B65-4DC1-B541-55E747825B80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D66D2D48-7040-4E10-AF91-DDD817B59FD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D66D2D48-7040-4E10-AF91-DDD817B59FD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D66D2D48-7040-4E10-AF91-DDD817B59FD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D66D2D48-7040-4E10-AF91-DDD817B59FD0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
